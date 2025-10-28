@@ -3,3 +3,9 @@ langchain-core
 langchain-community
 pypdf
 pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+hf-xet
+dotenv
+langchain_groq
